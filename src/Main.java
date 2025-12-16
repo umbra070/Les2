@@ -7,7 +7,6 @@ import java.util.Random;
 
 public class Main {
     static Main mainClass;
-    //private Main() {    }
     static Main getInstance(){
         if (mainClass == null) {
             mainClass = new Main();
